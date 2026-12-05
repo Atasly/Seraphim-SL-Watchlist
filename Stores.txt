@@ -100,6 +100,7 @@ Nefekalum
 No.Match
 No Match
 NoMatch
+NoRush
 
 # O
 Oushk
@@ -109,6 +110,7 @@ Opale
 Petrichor
 Puddles
 Polarbunny
+PFC
 
 # R
 Rotten

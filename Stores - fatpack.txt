@@ -12,6 +12,8 @@ Aii
 Bipolar
 Bonnie
 Bailizhi
+bearcat.egg
+Black Lotus
 
 # C
 Cheezu
@@ -54,6 +56,7 @@ Jeon
 Kiru
 Kottr
 Kururu
+Kotte
 
 # L
 Lunafell
@@ -67,6 +70,7 @@ Miwas
 miso
 MDN
 Mossu
+Meow.Chic
 
 # N
 Neo Kitsch
@@ -76,6 +80,7 @@ Nebur Cyborg
 # O
 Oracle
 Orlaith Velvet
+Obssesion
 
 # R
 Rebis
@@ -94,6 +99,9 @@ Sacrilege
 # T
 theROOM
 toksik
+
+# U
+Uzu
 
 # V
 Valentine
